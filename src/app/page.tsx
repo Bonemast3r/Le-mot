@@ -1,35 +1,15 @@
 "use client";
 
-import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import SearchForm from '../components/SearchForm';
 import ResultsDisplay from '../components/ResultsDisplay';
+import { useSearch } from '../hooks/useSearch';
 
 export default function Home() {
-  const [isLoading, setIsLoading] = useState(false);
-  const [results, setResults] = useState<string[]>([]);
-  const [hasSearched, setHasSearched] = useState(false);
-
-  const handleSearch = async (query: string) => {
-    if (!query) return;
-    setIsLoading(true);
-    setHasSearched(true);
-    setResults([]);
-
-    await new Promise(resolve => setTimeout(resolve, 1500));
-
-    const fakeResults = [
-      `Résultat pour "${query}" 1`,
-      `Résultat pour "${query}" 2`,
-      `Résultat pour "${query}" 3`,
-    ];
-
-    setResults(fakeResults);
-    setIsLoading(false);
-  };
+  const { results, loading, hasSearched, search } = useSearch();
 
   return (
-    <motion.main 
+    <motion.main
       className="flex min-h-screen flex-col items-center p-4 sm:p-24"
       animate={{ justifyContent: hasSearched ? 'flex-start' : 'center' }}
       transition={{ type: 'spring', damping: 20, stiffness: 80 }}
@@ -53,18 +33,18 @@ export default function Home() {
           )}
         </AnimatePresence>
 
-        <SearchForm onSearch={handleSearch} isLoading={isLoading} />
-        
+        <SearchForm onSearch={search} isLoading={loading} />
+
         <AnimatePresence>
           {hasSearched && (
-            <motion.div 
+            <motion.div
               key="results"
               initial={{ opacity: 0, y: 50 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 50 }}
               transition={{ type: 'spring', damping: 15, stiffness: 100, delay: 0.2 }}
             >
-              {results.length > 0 && <ResultsDisplay results={results} />}
+              <ResultsDisplay results={results} hasSearched={hasSearched} />
             </motion.div>
           )}
         </AnimatePresence>

@@ -4,8 +4,11 @@
   "description": "Retrouvez un mot à partir d'une description floue.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#1e1b4b",
-  "theme_color": "#1e1b4b",
+  "background_color": "#020617",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait",
+  "lang": "fr",
+  "categories": ["education", "utilities"],
   "icons": [
     {
       "src": "/icon-192x192.png",

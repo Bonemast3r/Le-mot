@@ -1,0 +1,122 @@
+[
+  {
+    "mot": "Bouchon",
+    "nature": "Nom masculin",
+    "definition": "Pièce servant à obturer l'ouverture d'une bouteille, en liège, plastique ou verre.",
+    "tags": ["bouteille", "fermer", "vin", "liège", "obturateur", "reboucher"]
+  },
+  {
+    "mot": "Tire-bouchon",
+    "nature": "Nom masculin",
+    "definition": "Ustensile servant à déboucher les bouteilles de vin en extrayant le bouchon de liège.",
+    "tags": ["bouteille", "vin", "ouvrir", "liège", "bouchon", "déboucher"]
+  },
+  {
+    "mot": "Évanescent",
+    "nature": "Adjectif",
+    "definition": "Qui disparaît progressivement, qui est fugace, qui s'efface peu à peu.",
+    "tags": ["disparaître", "fugace", "éphémère", "disparition", "effacer", "transitoire"]
+  },
+  {
+    "mot": "Procrastiner",
+    "nature": "Verbe intransitif",
+    "definition": "Remettre systématiquement au lendemain ce que l'on devrait faire aujourd'hui.",
+    "tags": ["remettre", "demain", "plus tard", "délai", "reporter", "paresse", "retarder"]
+  },
+  {
+    "mot": "Sérendipité",
+    "nature": "Nom féminin",
+    "definition": "Faculté de faire par hasard une découverte heureuse et inattendue en cherchant autre chose.",
+    "tags": ["hasard", "découverte", "chance", "inattendu", "heureux", "accident"]
+  },
+  {
+    "mot": "Palimpseste",
+    "nature": "Nom masculin",
+    "definition": "Manuscrit dont on a effacé l'écriture pour y écrire un nouveau texte, parfois plusieurs fois.",
+    "tags": ["manuscrit", "effacer", "réécrire", "parchemin", "texte", "ancien", "superposer"]
+  },
+  {
+    "mot": "Euphémisme",
+    "nature": "Nom masculin",
+    "definition": "Manière d'atténuer l'expression d'une idée pénible ou choquante en utilisant un mot plus doux.",
+    "tags": ["atténuer", "doux", "mot", "expression", "choc", "adoucir", "politesse"]
+  },
+  {
+    "mot": "Synesthésie",
+    "nature": "Nom féminin",
+    "definition": "Phénomène sensoriel où la stimulation d'un sens provoque une sensation dans un autre sens.",
+    "tags": ["sens", "couleur", "son", "goût", "perception", "sensation", "mélange"]
+  },
+  {
+    "mot": "Méandre",
+    "nature": "Nom masculin",
+    "definition": "Sinuosité d'un cours d'eau, ou par extension, détour compliqué d'un chemin ou d'une pensée.",
+    "tags": ["rivière", "courbe", "sinueux", "détour", "chemin", "eau", "zigzag"]
+  },
+  {
+    "mot": "Frugal",
+    "nature": "Adjectif",
+    "definition": "Qui se contente d'une nourriture simple et peu abondante, ou qui vit simplement.",
+    "tags": ["simple", "peu", "manger", "nourriture", "économe", "sobre", "modeste"]
+  },
+  {
+    "mot": "Lacunaire",
+    "nature": "Adjectif",
+    "definition": "Qui présente des lacunes, des manques, des parties absentes ou incomplètes.",
+    "tags": ["incomplet", "manque", "absent", "trou", "vide", "insuffisant", "partiel"]
+  },
+  {
+    "mot": "Ubiquité",
+    "nature": "Nom féminin",
+    "definition": "Capacité d'être présent en plusieurs endroits en même temps.",
+    "tags": ["partout", "présent", "lieu", "simultané", "même temps", "multiple"]
+  },
+  {
+    "mot": "Circumlocution",
+    "nature": "Nom féminin",
+    "definition": "Manière de s'exprimer en utilisant beaucoup de mots pour dire quelque chose de simple.",
+    "tags": ["mots", "long", "tourner", "exprimer", "dire", "détour", "verbeux"]
+  },
+  {
+    "mot": "Liminaire",
+    "nature": "Adjectif",
+    "definition": "Qui se situe au seuil, au début d'un texte ou d'une période, qui introduit.",
+    "tags": ["début", "seuil", "introduction", "préface", "entrée", "premier", "préliminaire"]
+  },
+  {
+    "mot": "Catharsis",
+    "nature": "Nom féminin",
+    "definition": "Libération émotionnelle intense, purification intérieure par l'expression des émotions refoulées.",
+    "tags": ["émotion", "libération", "pleurer", "sentir", "purifier", "ressentir", "thérapie"]
+  },
+  {
+    "mot": "Aphorisme",
+    "nature": "Nom masculin",
+    "definition": "Courte formule qui résume un principe ou une vérité de manière concise et frappante.",
+    "tags": ["citation", "phrase", "courte", "sagesse", "pensée", "maxime", "vérité"]
+  },
+  {
+    "mot": "Velléitaire",
+    "nature": "Adjectif",
+    "definition": "Qui a des velléités, qui forme des projets sans les mener à bien, qui manque de volonté.",
+    "tags": ["projet", "volonté", "commencer", "finir", "abandon", "indécis", "motivation"]
+  },
+  {
+    "mot": "Prégnant",
+    "nature": "Adjectif",
+    "definition": "Qui s'impose avec force à l'esprit, qui a une présence marquante et difficile à oublier.",
+    "tags": ["fort", "marquer", "esprit", "impressionnant", "mémorable", "puissant", "frappant"]
+  },
+  {
+    "mot": "Amalgame",
+    "nature": "Nom masculin",
+    "definition": "Mélange confus d'éléments disparates, ou confusion entre des choses différentes.",
+    "tags": ["mélange", "confus", "différent", "mélanger", "amalgamer", "réunir", "fusion"]
+  },
+  {
+    "mot": "Épiphanie",
+    "nature": "Nom féminin",
+    "definition": "Moment de révélation soudaine, prise de conscience illuminante sur quelque chose.",
+    "tags": ["révélation", "comprendre", "soudain", "lumière", "idée", "illumination", "découverte"]
+  }
+]
