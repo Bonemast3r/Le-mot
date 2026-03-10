@@ -1,53 +1,53 @@
-# To learn more about how to use Nix to configure your environment
-# see: https://developers.google.com/idx/guides/customize-idx-env
+
 { pkgs, ... }: {
-  # Which nixpkgs channel to use.
-  channel = "stable-24.05"; # or "unstable"
-  # Use https://search.nixos.org/packages to find packages
+  # Utiliser le channel Nix le plus à jour pour avoir accès aux dernières versions des paquets.
+  channel = "unstable";
+
+  # Paquets nécessaires pour notre environnement de développement.
   packages = [
-    # pkgs.go
-    # pkgs.python311
-    # pkgs.python311Packages.pip
-    # pkgs.nodejs_20
-    # pkgs.nodePackages.nodemon
+    # Node.js version 20.x pour le développement web moderne.
+    pkgs.nodejs_20
+
+    # Outils de la CLI Firebase pour le déploiement et l'interaction avec les services Firebase.
+    pkgs.firebase-tools
+
+    # Client de terminal pour tester les APIs (utile pour le /api/search).
+    pkgs.curl
   ];
-  # Sets environment variables in the workspace
-  env = {};
+
+  # Extensions VS Code pour améliorer l'expérience de développement.
   idx = {
-    # Search for the extensions you want on https://open-vsx.org/ and use "publisher.id"
     extensions = [
-      # "vscodevim.vim"
-      "google.gemini-cli-vscode-ide-companion"
+      # Support essentiel pour Tailwind CSS dans l'éditeur.
+      "bradlc.vscode-tailwindcss"
+      # Outil de linting pour la qualité du code TypeScript/JavaScript.
+      "dbaeumer.vscode-eslint"
+      # Coloration syntaxique et intellisense pour les fichiers .nix.
+      "jnoortheen.nix-ide"
     ];
-    # Enable previews
+
+    # Configuration du workspace au démarrage.
+    workspace = {
+      # À la première création du workspace, installer les dépendances npm.
+      onCreate = {
+        install-deps = "npm install";
+      };
+
+      # À chaque démarrage du workspace, lancer le serveur de développement Next.js.
+      onStart = {
+        start-dev-server = "npm run dev";
+      };
+    };
+
+    # Configuration de la prévisualisation web.
     previews = {
       enable = true;
       previews = {
-        # web = {
-        #   # Example: run "npm run dev" with PORT set to IDX's defined port for previews,
-        #   # and show it in IDX's web preview panel
-        #   command = ["npm" "run" "dev"];
-        #   manager = "web";
-        #   env = {
-        #     # Environment variables to set for your server
-        #     PORT = "$PORT";
-        #   };
-        # };
-      };
-    };
-    # Workspace lifecycle hooks
-    workspace = {
-      # Runs when a workspace is first created
-      onCreate = {
-        # Example: install JS dependencies from NPM
-        # npm-install = "npm install";
-        # Open editors for the following files by default, if they exist:
-        default.openFiles = [ ".idx/dev.nix" "README.md" ];
-      };
-      # Runs when the workspace is (re)started
-      onStart = {
-        # Example: start a background task to watch and re-build backend code
-        # watch-backend = "npm run watch-backend";
+        # Prévisualisation pour notre application web Next.js.
+        web = {
+          command = ["npm" "run" "dev" "--" "--port" "$PORT"];
+          manager = "web";
+        };
       };
     };
   };

@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-radial from-[#1e1b4b] via-[#0f172a] to-[#020617] text-white/90 font-sans;
+  }
+}
